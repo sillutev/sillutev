@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>sillutev</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,'Segoe UI',Arial,sans-serif; background:#0f0f14; color:#eaeaea; line-height:1.6; padding:16px; }
+header { text-align:center; padding:48px 16px 32px; background:linear-gradient(135deg,#1a1a2e,#16213e); border-radius:16px; margin-bottom:32px; }
+header h1 { font-size:2em; margin-bottom:8px; }
+.subtitle { color:#9aa0b4; margin-bottom:20px; }
+.buttons { display:flex; flex-direction:column; gap:12px; align-items:center; }
+.tiktok-btn, .tg-btn { display:inline-block; width:220px; text-align:center; padding:12px 28px; color:#fff; text-decoration:none; border-radius:50px; font-weight:bold; }
+.tiktok-btn { background:#fe2c55; }
+.tg-btn { background:#2aabee; }
+footer { text-align:center; color:#6b7080; margin-top:48px; padding:16px; font-size:.85em; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>sillutev</h1>
+  <p class="subtitle">Мои соцсети</p>
+  <div class="buttons">
+    <a class="tiktok-btn" href="https://www.tiktok.com/@silllutev?_r=1&_t=ZN-9CIiwqjh0NC" target="_blank" rel="noopener">🎵 Мой TikTok</a>
+    <a class="tg-btn" href="https://t.me/sillutev" target="_blank" rel="noopener">✈️ Мой Telegram</a>
+  </div>
+</header>
+
+<footer>
+  <p>© 2026 sillutev</p>
+</footer>
+
+</body>
+</html>
